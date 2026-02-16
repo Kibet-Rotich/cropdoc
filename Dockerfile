@@ -26,7 +26,10 @@ COPY --chown=user . .
 # 7. Create Necessary Directories (for media uploads)
 RUN mkdir -p /app/media /app/staticfiles && \
     chown -R user:user /app/media /app/staticfiles
-
+# Ensure the folder exists and the user owns it
+RUN mkdir -p /app/media/sample_images && \
+    chown -R user:user /app/media
+    
 # 8. Switch to Non-Root User
 USER user
 
