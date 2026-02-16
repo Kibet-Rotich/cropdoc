@@ -1,0 +1,13 @@
+
+# Ignore the database
+*.sqlite3
+
+# Ignore all media files (uploads and samples)
+media/
+cropdoc/media/
+
+# Standard Python ignores
+__pycache__/
+*.pyc
+venv/
+.env
